@@ -1,12 +1,11 @@
 # th_challenge_assets
 
-Hosted binary assets for the Thermia.ai viscosity-prediction technical challenge.
+Hosted binary assets for a technical challenge.
 
 ## `oracle.pkl`
 
-The fitted **viscosity oracle** (Mordred descriptors, TabICL contexts, per-system
-Arrhenius/Andrade lines, and the isotonic confidence calibrator) used by
-`predict.py` in the main challenge repository.
+The fitted model checkpoint (`oracle`) used by `predict.py` in the main challenge
+repository.
 
 It is not committed to the challenge repo (large checkpoint); it is published here
 as a GitHub **Release asset** so `predict.py` can fetch it, or rebuild it locally if absent.
